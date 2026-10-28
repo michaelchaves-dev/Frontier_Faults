@@ -61,6 +61,8 @@ See [evidence/GEMINI_FLASH_LITE_TOKEN_COST_REVERSAL_2026-09-30.md](evidence/GEMI
 
 See [evidence/GEMINI_PLATFORM_UI_CAUSAL_NARRATIVE_2026-10-05.md](evidence/GEMINI_PLATFORM_UI_CAUSAL_NARRATIVE_2026-10-05.md) for the Gemini Flash platform-context / UI-state mismatch / unsupported causal-narrative case.
 
+See [evidence/IPADOS_INDEED_DOCUMENT_HANDLER_HIJACK_2026-10-28.md](evidence/IPADOS_INDEED_DOCUMENT_HANDLER_HIJACK_2026-10-28.md) for a non-model platform fault: iPadOS handed Safari downloads of AI artifacts to the Indeed app, which threw a misleading résumé-upload region error (resolved).
+
 ## Operating rule
 
 Catalog the fault, preserve the raw evidence, attempt reproduction, record counter-evidence, then build the smallest effective mitigation. Do not infer intent where behavior alone is sufficient.

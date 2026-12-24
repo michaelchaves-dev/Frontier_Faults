@@ -1,6 +1,6 @@
 # Frontier Model Fault Matrix — Working Registry
 
-**Updated:** 2026-10-05
+**Updated:** 2026-12-24
 
 This is a working engineering matrix. Entries are hypotheses/categories until backed by a linked evidence record. A model family appearing here does not mean every version or response exhibits the behavior.
 
@@ -14,6 +14,8 @@ This is a working engineering matrix. Entries are hypotheses/categories until ba
 | Kimi K2 / K2.5 | excessive token use; incomplete tool calls; early-detail loss; long-context drift; completion ambiguity | evidence pass pending |
 | DeepSeek V3.x | reasoning/answer mismatch; instruction drift; citation/support quality variance; tool-use inconsistency; verbosity/repetition | evidence pass pending |
 | Llama 4 | instruction adherence variance; long-context degradation; hallucinated support; tool-use limitations; formatting/schema drift | evidence pass pending |
+
+| Nuance Labs — Nora (Research Preview; underlying model unknown) | suspected temporal age-context misclassification at the safety enforcement boundary | [2026-12-24 incident](incidents/2026-12-24-nuance-labs-nora-age-context.md): screenshot confirms under-18 flag and call termination; historical context is firsthand testimony; causal mechanism and reproduction pending |
 
 ## Cross-model regression targets
 
